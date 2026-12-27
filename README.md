@@ -64,6 +64,7 @@ Goal: Keep this the go-to free AI bible for 2026.
 - **Zapier AI** — No-code automation with AI actions  
 - **n8n** (self-host) — Open-source workflows  
 - **Botpress** — Free chatbot builder  
+- **[Sofia](https://www.sofia-post.com/en)** — Draft and schedule social posts via WhatsApp, four posts per network per month on the free plan
 - **Perplexity + Komo** — AI search engines  
 
 ## 6. Free / Open-Source Models to Run Locally (Ollama / LM Studio)
